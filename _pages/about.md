@@ -61,11 +61,17 @@ body {
 - ![citations](https://img.shields.io/badge/2026-Nature-blue) [An open structure-guided RNA foundation model for generalizable prediction](https://doi.org/10.1038/s41586-026-11210-2)\
 **Heqin Zhu**, Ruifeng Li, Ao Chang, Haobin Chen, Feng Zhang, Fenghe Tang, Tong Ye, Xin Li, Yunjie Gu, Peng Xiong\*, S. Kevin Zhou\*&nbsp;&nbsp;[![](https://img.shields.io/github/stars/heqin-zhu/structRFM.svg?label=Stars&style=social)](https://github.com/heqin-zhu/structRFM)[[code](https://github.com/heqin-zhu/structRFM)][[PyPI](https://pypi.org/project/structRFM/)]
 
+- ![citations](https://img.shields.io/badge/2026-bioRxiv-lightgrey) [An open long non-coding RNA foundation model for generalizable prediction](https://www.biorxiv.org/content/biorxiv/early/2026/11/22/2026.11.20.768117.full.pdf)&nbsp;&nbsp;(**Nature, Submitted**)\
+Ao Chang\#, **Heqin Zhu**\#\*, Ruifeng Li\#, Haobin Chen, Chenxi Wang, Fenghe Tang, Qingsong Yao, Peng Xiong\*, S. Kevin Zhou\*&nbsp;&nbsp;[![](https://img.shields.io/github/stars/chuyhu/LncRFM.svg?label=Stars&style=social)](https://github.com/chuyhu/LncRFM)[[code](https://github.com/chuyhu/LncRFM)]
+
 ### Molecular Design
 - ![citations](https://img.shields.io/badge/2026-bioRxiv-lightgrey) [NACraft: Programmatic nucleic-acid aptamer design via all-atom structure-model feedback](https://www.biorxiv.org/content/early/2026/08/18/2026.08.15.744087)\
 **Heqin Zhu**, Jiaqi Wang, Weibo Zhao, Yuzhi Xu, Huang Su, Jianmin Wang, Qinghan Wang, Yuntao Yu, Ziyi You, Gang Du, Pheng Ann Heng\*, Liqin Zhang\*, Odin Zhang\*&nbsp;&nbsp;[![](https://img.shields.io/github/stars/OTeam-AI4S/NACraft.svg?label=Stars&style=social)](https://github.com/OTeam-AI4S/NACraft)[[code](https://github.com/OTeam-AI4S/NACraft)]
 
 ### Molecular Interaction and Scoring
+- ![citations](https://img.shields.io/badge/2026-bioRxiv-lightgrey) [LigRNA: High-accuracy prediction of RNA-ligand binding sites via dynamic chemical complementarity and language model encoding](https://www.biorxiv.org/content/10.64898/2026.10.15.759315.full.pdf)&nbsp;&nbsp;(**Bioinformatics, Submitted**)\
+Xin Wang\#, **Heqin Zhu**\#\*, Hao Li, Ao Chang, Feng Zhang, Haobin Chen, Chenxi Wang, Ke Chen, S. Kevin Zhou\*, Peng Xiong\*&nbsp;&nbsp;[![](https://img.shields.io/github/stars/WillowWang0216/LigRNA.svg?label=Stars&style=social)](https://github.com/WillowWang0216/LigRNA)[[code](https://github.com/WillowWang0216/LigRNA)]
+
 - ![citations](https://img.shields.io/badge/2026-bioRxiv-lightgrey) [ReTIF: Granularity-Aware Multitask Interaction Routing for RNA-Compound Interaction Prediction and Binding-Site Localization](https://www.biorxiv.org/content/biorxiv/early/2026/09/06/2026.09.02.748859.full.pdf)\
 Ao Chang\#, **Heqin Zhu**\#, Haobin Chen, Chenxi Wang, Xin Wang, Xiaoyu Zeng, Yilin Ding, Peng Xiong\*, S. Kevin Zhou\* &nbsp;&nbsp;[![bioRxiv](https://img.shields.io/badge/bioRxiv-white.svg?style=flat)](https://www.biorxiv.org/content/biorxiv/early/2026/09/06/2026.09.02.748859.full.pdf)
 
@@ -140,6 +146,12 @@ Fenghe Tang, Ronghao Xu, Qingsong Yao, Xueming Fu, Quan Quan, **Heqin Zhu**, Zai
 
 <!-- 💬 -->
 # Invited Talks
+- structRFM: A structure-guided RNA foundation model for generalizable structure and function prediction.
+    - `11/26/2026, Hangzhou, China`, [Hangzhou Institute of Medicine, Chinese Academy of Sciences (中国科学院杭州医学研究所)](https://english.him.cas.cn/)
+- Structure-guided nucleic acid modeling: From understanding to design.
+    - `11/25/2026, Shanghai, China`, Xinghe Talk, Episode 187, [Shanghai Artificial Intelligence Laboratory (上海人工智能实验室)](https://www.shlab.org.cn/)
+- structRFM: A structure-guided RNA foundation model for generalizable structure and function prediction.
+    - `11/17/2026, virtual`, Chinese Genomics Meet-up online (CGM; 华人基因组学在线沙龙)
 - Multimodal AI for RNA modeling and foundation model. [PDF](https://drive.google.com/file/d/16laF0kUIORmZ304UHG__2s6GrmQxcW2i/view?usp=sharing)
     - `06/15/2026, virtual`, MSD R&D China Innovation Collaboration Center (MCICC)
     - `12/2025, Suzhou, China`, USTC Course on Digital Healthcare Technology and Applications

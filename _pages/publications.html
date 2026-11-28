@@ -160,6 +160,9 @@ markdown: 0
       {% else %}
         {{ pub.title }}
       {% endif %}
+      {% if pub.submission %}
+        &nbsp; <strong>({{ pub.submission | escape }})</strong>
+      {% endif %}
     </div>
 
     <div class="pub-authors">

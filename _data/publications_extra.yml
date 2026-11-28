@@ -1,6 +1,7 @@
 # Supplementary publication annotations
 # Merged with bib data by scripts/bib_to_yaml.py
 # Fields: first_author (bool), corresponding (bool), highlight (bool), links (map)
+# Optional submission text is displayed separately from the publication venue.
 
 # RNA Foundation Model
 zhu2026open:
@@ -357,4 +358,57 @@ zhou2026admet:
       corresponding: true
 
 wang2026ligrna:
-  url: "https://www.biorxiv.org/content/10.64898/2026.10.15.759315v1"
+  title: "LigRNA: High-accuracy prediction of RNA-ligand binding sites via dynamic chemical complementarity and language model encoding"
+  year: 2026
+  venue_short: "bioRxiv"
+  venue_type: preprint
+  submission: "Bioinformatics, Submitted"
+  url: "https://www.biorxiv.org/content/10.64898/2026.10.15.759315.full.pdf"
+  full_author_list:
+    - name: Xin Wang
+      first_author: true
+    - name: Heqin Zhu
+      highlight: true
+      first_author: true
+      corresponding: true
+    - name: Hao Li
+    - name: Ao Chang
+    - name: Feng Zhang
+    - name: Haobin Chen
+    - name: Chenxi Wang
+    - name: Ke Chen
+    - name: S. Kevin Zhou
+      corresponding: true
+    - name: Peng Xiong
+      corresponding: true
+  links:
+    biorxiv: "https://www.biorxiv.org/content/10.64898/2026.10.15.759315.full.pdf"
+    code: "https://github.com/WillowWang0216/LigRNA"
+
+chang2026open:
+  title: "An open long non-coding RNA foundation model for generalizable prediction"
+  year: 2026
+  venue_short: "bioRxiv"
+  venue_type: preprint
+  submission: "Nature, Submitted"
+  url: "https://www.biorxiv.org/content/biorxiv/early/2026/11/22/2026.11.20.768117.full.pdf"
+  full_author_list:
+    - name: Ao Chang
+      first_author: true
+    - name: Heqin Zhu
+      highlight: true
+      first_author: true
+      corresponding: true
+    - name: Ruifeng Li
+      first_author: true
+    - name: Haobin Chen
+    - name: Chenxi Wang
+    - name: Fenghe Tang
+    - name: Qingsong Yao
+    - name: Peng Xiong
+      corresponding: true
+    - name: S. Kevin Zhou
+      corresponding: true
+  links:
+    biorxiv: "https://www.biorxiv.org/content/biorxiv/early/2026/11/22/2026.11.20.768117.full.pdf"
+    code: "https://github.com/chuyhu/LncRFM"

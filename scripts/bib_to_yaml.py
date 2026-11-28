@@ -205,8 +205,9 @@ def convert_entry(entry: dict, extra: dict, raw_bibtex: dict) -> dict:
         if not venue_short:
             venue_short = venue
 
-    # URL: derive from arXiv ID or DOI when the url field is missing
-    url = entry.get("url", "")
+    # Supplementary URLs take precedence over links from BibTeX re-exports.
+    # Derive from arXiv ID or DOI when the url field is missing.
+    url = extra_data.get("url", entry.get("url", ""))
     doi = entry.get("doi", "")
     if not url:
         m = re.search(r"arXiv[: ]+(\d{4}\.\d{4,5})", f"{entry.get('journal', '')} {entry.get('eprint', '')}")
@@ -214,15 +215,13 @@ def convert_entry(entry: dict, extra: dict, raw_bibtex: dict) -> dict:
             url = f"https://arxiv.org/abs/{m.group(1)}"
     if not url and doi:
         url = f"https://doi.org/{doi}"
-    if not url:
-        url = extra_data.get("url", "")
 
     # Links
     links = extra_data.get("links", {})
     if not links:
         links = {}
 
-    return {
+    publication = {
         "id": bib_id,
         "title": title,
         "authors": authors,
@@ -233,6 +232,9 @@ def convert_entry(entry: dict, extra: dict, raw_bibtex: dict) -> dict:
         "links": links,
         "bibtex": extra_data.get("bibtex", raw_bibtex.get(bib_id, "")),
     }
+    if extra_data.get("submission"):
+        publication["submission"] = extra_data["submission"]
+    return publication
 
 
 def extract_raw_bibtex(bib_path: Path) -> dict:

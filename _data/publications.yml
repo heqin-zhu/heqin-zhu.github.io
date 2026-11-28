@@ -454,12 +454,12 @@
   authors:
   - name: Xin Wang
     highlight: false
-    first_author: false
+    first_author: true
     corresponding: false
   - name: Heqin Zhu
     highlight: true
-    first_author: false
-    corresponding: false
+    first_author: true
+    corresponding: true
   - name: Hao Li
     highlight: false
     first_author: false
@@ -487,16 +487,18 @@
   - name: S. Kevin Zhou
     highlight: false
     first_author: false
-    corresponding: false
+    corresponding: true
   - name: Peng Xiong
     highlight: false
     first_author: false
-    corresponding: false
+    corresponding: true
   year: 2026
   venue: bioRxiv
   venue_type: preprint
-  url: https://www.biorxiv.org/content/10.64898/2026.10.15.759315v1
-  links: {}
+  url: https://www.biorxiv.org/content/10.64898/2026.10.15.759315.full.pdf
+  links:
+    biorxiv: https://www.biorxiv.org/content/10.64898/2026.10.15.759315.full.pdf
+    code: https://github.com/WillowWang0216/LigRNA
   bibtex: "@article{wang2026ligrna,\n  title={LigRNA: High-accuracy prediction of\
     \ RNA-ligand binding sites via dynamic chemical complementarity and language model\
     \ encoding},\n  author={Wang, Xin and Zhu, Heqin and Li, Hao and Chang, Ao and\
@@ -504,6 +506,7 @@
     \ and Xiong, Peng},\n  journal={bioRxiv},\n  pages={2026--10},\n  year={2026},\n\
     \  publisher={Cold Spring Harbor Laboratory},\n  url={https://www.biorxiv.org/content/10.64898/2026.10.15.759315v1},\n\
     \  doi={10.64898/2026.10.15.759315}\n}"
+  submission: Bioinformatics, Submitted
 - id: lv2026thinking
   title: 'Thinking Like a Clinician: A Cognitive AI Agent for Clinical Diagnosis via
     Panoramic Profiling and Adversarial Debate'
@@ -546,6 +549,59 @@
     \  author={Lv, Zhiqi and Tu, Duofan and Li, Jun and Zhao, Mingyue and Zhu, Heqin\
     \ and Li, Wenliang and Zhou, S. Kevin},\n  journal={arXiv},\n  year={2026},\n\
     \  url={https://arxiv.org/abs/2604.23605}\n}"
+- id: chang2026open
+  title: An open long non-coding RNA foundation model for generalizable prediction
+  authors:
+  - name: Ao Chang
+    highlight: false
+    first_author: true
+    corresponding: false
+  - name: Heqin Zhu
+    highlight: true
+    first_author: true
+    corresponding: true
+  - name: Ruifeng Li
+    highlight: false
+    first_author: true
+    corresponding: false
+  - name: Haobin Chen
+    highlight: false
+    first_author: false
+    corresponding: false
+  - name: Chenxi Wang
+    highlight: false
+    first_author: false
+    corresponding: false
+  - name: Fenghe Tang
+    highlight: false
+    first_author: false
+    corresponding: false
+  - name: Qingsong Yao
+    highlight: false
+    first_author: false
+    corresponding: false
+  - name: Peng Xiong
+    highlight: false
+    first_author: false
+    corresponding: true
+  - name: S. Kevin Zhou
+    highlight: false
+    first_author: false
+    corresponding: true
+  year: 2026
+  venue: bioRxiv
+  venue_type: preprint
+  url: https://www.biorxiv.org/content/biorxiv/early/2026/11/22/2026.11.20.768117.full.pdf
+  links:
+    biorxiv: https://www.biorxiv.org/content/biorxiv/early/2026/11/22/2026.11.20.768117.full.pdf
+    code: https://github.com/chuyhu/LncRFM
+  bibtex: "@article{chang2026open,\n  title={An open long non-coding RNA foundation\
+    \ model for generalizable prediction},\n  author={Chang, Ao and Zhu, Heqin and\
+    \ Li, Ruifeng and Chen, Haobin and Wang, Chenxi and Tang, Fenghe and Yao, Qingsong\
+    \ and Xiong, Peng and Zhou, S. Kevin},\n  journal={bioRxiv},\n  pages={2026--11},\n\
+    \  year={2026},\n  publisher={Cold Spring Harbor Laboratory},\n  url={https://www.biorxiv.org/content/biorxiv/early/2026/11/22/2026.11.20.768117.full.pdf}\n\
+    }"
+  submission: Nature, Submitted
 - id: zhu2025deep
   title: Deep generalizable prediction of RNA secondary structure via base pair motif
     energy
