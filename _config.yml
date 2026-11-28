@@ -23,12 +23,17 @@ baidu_site_verification  :  # https://ziyuan.baidu.com/login/index?u=/site/index
 author:
   name             : "Heqin Zhu (朱河勤)"
   avatar           : "/images/android-chrome-512x512.png"
-  bio              : "Postdoc fellow at CUHK CSE"
+  bio              : "Postdoc fellow at CSE, CUHK"
+  # Supports Markdown text and links in the sidebar.
+  # I work on **AI for Biology**, focusing on
+  # biological foundation models and molecular design.
+  sidebar_text     : |
+    AI for Science, AI Biology, Foundation Model, Agent.
   location         : 
   employer         :
   pubmed           : 
   googlescholar    : "https://scholar.google.com/citations?user=YkfSFekAAAAJ"
-  email            : "zhuheqin1@gamil.com"
+  email            : "zhuheqin1@gmail.com"
   researchgate     : #"https://www.researchgate.net/profile/Heqin-Zhu-2"
   uri              :
   bitbucket        :
@@ -39,6 +44,7 @@ author:
   foursquare       :
   github           : "heqin-zhu"
   CV               : "files/CV/ZHU_Heqin_CV.pdf"
+  CV_zh            : "files/CV/朱河勤_简历.pdf"
   google_plus      :
   google_plus      :
   keybase          :

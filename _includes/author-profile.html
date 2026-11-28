@@ -13,20 +13,31 @@
     {% if author.bio %}<p class="author__bio">{{ author.bio }}</p>{% endif %}
   </div>
 
+  <div class="author__details">
+    {% if author.sidebar_text %}
+      <div class="author__sidebar-text">{{ author.sidebar_text | markdownify }}</div>
+    {% endif %}
+    {% if author.CV or author.CV_zh %}
+      <p class="author__cv-links">
+        <i class="fas fa-fw fa-address-card" aria-hidden="true"></i>
+        {% if author.CV %}<a href="{{ author.CV | relative_url }}">CV</a>{% endif %}
+        {% if author.CV and author.CV_zh %}<span aria-hidden="true"> · </span>{% endif %}
+        {% if author.CV_zh %}<a href="{{ author.CV_zh | relative_url }}">简历</a>{% endif %}
+      </p>
+    {% endif %}
+    {% if author.email %}
+      <p class="author__email">
+        <i class="fas fa-fw fa-envelope" aria-hidden="true"></i>
+        Email: <a href="mailto:{{ author.email | escape }}">{{ author.email | escape }}</a>
+      </p>
+    {% endif %}
+  </div>
+
   <div class="author__urls-wrapper">
     <!-- <button class="btn btn--inverse">More Info & Contact</button> -->
     <ul class="author__urls social-icons">
-      {% if site.description %}
-        <li><div style="white-space: normal; margin-bottom: 1em;">{{ site.description }}</div></li>
-      {% endif %}
       {% if author.location %}
         <li><i class="fa fa-fw fa-map-marker" aria-hidden="true"></i> {{ author.location }}</li>
-      {% endif %}
-      {% if author.email %}
-        <li><a href="mailto:{{ author.email }}"><i class="fas fa-fw fa-envelope" aria-hidden="true"></i> Email</a></li>
-      {% endif %}
-      {% if author.CV %}
-        <li><a href="{{ author.CV }}"><i class="fas fa-fw fa-address-card"></i> CV</a></li>
       {% endif %}
       {% if author.googlescholar %}
         <li><a href="{{ author.googlescholar }}"><i class="fas fa-fw fa-graduation-cap"></i> Google Scholar</a></li>
@@ -126,14 +137,8 @@
       {% if author.uri %}
         <a href="{{ author.uri }}"><i class="fas fa-fw fa-link" aria-hidden="true"></i></a>
       {% endif %}
-      {% if author.email %}
-        <a href="mailto:{{ author.email }}"><i class="fas fa-fw fa-envelope" aria-hidden="true"></i></a>
-      {% endif %}
       {% if author.github %}
         <a href="https://github.com/{{ author.github }}"><i class="fab fa-fw fa-github" aria-hidden="true"></i></a>
-      {% endif %}
-      {% if author.CV %}
-        <li><a href="{{ author.CV }}"><i class="fas fa-fw fa-address-card"></i></a></li>
       {% endif %}
       {% if author.orcid %}
         <a href="{{ author.orcid }}"><i class="ai ai-orcid-square ai-fw"></i></a>
