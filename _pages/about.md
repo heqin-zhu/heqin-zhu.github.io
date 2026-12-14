@@ -45,6 +45,7 @@ body {
 
 <!-- 🔥 -->
 # News
+- 12/2026: &nbsp; ReTIF ([bioRxiv](https://www.biorxiv.org/content/early/2026/09/06/2026.09.02.748859), [code](https://github.com/chuyhu/ReTIF)) has been accepted by **AAAI 2027**.
 - 11/2026: &nbsp; [structRFM](https://doi.org/10.1038/s41586-026-11210-2) has been published in **Nature**.
 - 08/2026: &nbsp; We release NACraft ([bioRxiv](https://www.biorxiv.org/content/early/2026/08/18/2026.08.15.744087), [code](https://github.com/OTeam-AI4S-AI4S/NACraft)), a training-free, programmatic framework for protein-binding nucleic-acid aptamer design.
 - 05/2026: &nbsp; Honored to be awarded the **Chinese Academy of Sciences, the President Scholarship**.
@@ -73,8 +74,8 @@ Ao Chang\#, **Heqin Zhu**\#\*, Ruifeng Li\#, Haobin Chen, Chenxi Wang, Fenghe Ta
 - ![citations](https://img.shields.io/badge/2026-bioRxiv-lightgrey) [LigRNA: High-accuracy prediction of RNA-ligand binding sites via dynamic chemical complementarity and language model encoding](https://www.biorxiv.org/content/10.64898/2026.10.15.759315.full.pdf)&nbsp;&nbsp;(**Bioinformatics, Submitted**)\
 Xin Wang\#, **Heqin Zhu**\#\*, Hao Li, Ao Chang, Feng Zhang, Haobin Chen, Chenxi Wang, Ke Chen, S. Kevin Zhou\*, Peng Xiong\*&nbsp;&nbsp;[![](https://img.shields.io/github/stars/WillowWang0216/LigRNA.svg?label=Stars&style=social)](https://github.com/WillowWang0216/LigRNA)[[code](https://github.com/WillowWang0216/LigRNA)]
 
-- ![citations](https://img.shields.io/badge/2026-bioRxiv-lightgrey) [ReTIF: Granularity-Aware Multitask Interaction Routing for RNA-Compound Interaction Prediction and Binding-Site Localization](https://www.biorxiv.org/content/biorxiv/early/2026/09/06/2026.09.02.748859.full.pdf)\
-Ao Chang\#, **Heqin Zhu**\#, Haobin Chen, Chenxi Wang, Xin Wang, Xiaoyu Zeng, Yilin Ding, Peng Xiong\*, S. Kevin Zhou\* &nbsp;&nbsp;[![bioRxiv](https://img.shields.io/badge/bioRxiv-white.svg?style=flat)](https://www.biorxiv.org/content/biorxiv/early/2026/09/06/2026.09.02.748859.full.pdf)
+- ![citations](https://img.shields.io/badge/2027-AAAI-blue) [ReTIF: Granularity-Aware Multitask Interaction Routing for RNA-Compound Interaction Prediction and Binding-Site Localization](https://www.biorxiv.org/content/biorxiv/early/2026/09/06/2026.09.02.748859.full.pdf)&nbsp;&nbsp;(**Accepted**)\
+Ao Chang\#, **Heqin Zhu**\#, Haobin Chen, Chenxi Wang, Xin Wang, Xiaoyu Zeng, Yilin Ding, Peng Xiong\*, S. Kevin Zhou\* &nbsp;&nbsp;[![bioRxiv](https://img.shields.io/badge/bioRxiv-white.svg?style=flat)](https://www.biorxiv.org/content/biorxiv/early/2026/09/06/2026.09.02.748859.full.pdf)[![GitHub Stars](https://img.shields.io/github/stars/chuyhu/ReTIF.svg?label=Stars&style=social)](https://github.com/chuyhu/ReTIF)[[code](https://github.com/chuyhu/ReTIF)]
 
 ### Structure and Function Prediction
 - ![citations](https://img.shields.io/badge/2026-ICLR-blue) [NC-Bench and NCfold for RNA non-canonical base pair prediction](https://www.biorxiv.org/content/early/2025/11/17/2025.11.16.688746)\

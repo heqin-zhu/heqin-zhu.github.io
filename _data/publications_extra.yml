@@ -325,7 +325,20 @@ zhu2026nacraft:
     - name: Odin Zhang
       corresponding: true
 chang2026retif:
+  # Keep the original entry key; the accepted conference year is 2027.
+  year: 2027
+  venue_short: "AAAI"
+  venue_type: conference
+  submission: "Accepted"
   url: "https://www.biorxiv.org/content/early/2026/09/06/2026.09.02.748859"
+  bibtex: |-
+    @inproceedings{chang2026retif,
+      title={ReTIF: Granularity-Aware Multitask Interaction Routing for RNA-Compound Interaction Prediction and Binding-Site Localization},
+      author={Chang, Ao and Zhu, Heqin and Chen, Haobin and Wang, Chenxi and Wang, Xin and Zeng, Xiaoyu and Ding, Yilin and Xiong, Peng and Zhou, S. Kevin},
+      booktitle={Proceedings of the AAAI Conference on Artificial Intelligence},
+      year={2027},
+      url={https://www.biorxiv.org/content/early/2026/09/06/2026.09.02.748859}
+    }
   authors_annotation:
     - name: Heqin Zhu
       highlight: true
@@ -336,6 +349,9 @@ chang2026retif:
       corresponding: true
     - name: S. Kevin Zhou
       corresponding: true
+  links:
+    biorxiv: "https://www.biorxiv.org/content/biorxiv/early/2026/09/06/2026.09.02.748859.full.pdf"
+    code: "https://github.com/chuyhu/ReTIF"
 zhou2026admet:
   full_author_list:
     - name: Yiling Zhou

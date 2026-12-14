@@ -1,3 +1,58 @@
+- id: chang2026retif
+  title: 'ReTIF: Granularity-Aware Multitask Interaction Routing for RNA-Compound
+    Interaction Prediction and Binding-Site Localization'
+  authors:
+  - name: Ao Chang
+    highlight: false
+    first_author: true
+    corresponding: false
+  - name: Heqin Zhu
+    highlight: true
+    first_author: true
+    corresponding: false
+  - name: Haobin Chen
+    highlight: false
+    first_author: false
+    corresponding: false
+  - name: Chenxi Wang
+    highlight: false
+    first_author: false
+    corresponding: false
+  - name: Xin Wang
+    highlight: false
+    first_author: false
+    corresponding: false
+  - name: Xiaoyu Zeng
+    highlight: false
+    first_author: false
+    corresponding: false
+  - name: Yilin Ding
+    highlight: false
+    first_author: false
+    corresponding: false
+  - name: Peng Xiong
+    highlight: false
+    first_author: false
+    corresponding: true
+  - name: S. Kevin Zhou
+    highlight: false
+    first_author: false
+    corresponding: true
+  year: 2027
+  venue: AAAI
+  venue_type: conference
+  url: https://www.biorxiv.org/content/early/2026/09/06/2026.09.02.748859
+  links:
+    biorxiv: https://www.biorxiv.org/content/biorxiv/early/2026/09/06/2026.09.02.748859.full.pdf
+    code: https://github.com/chuyhu/ReTIF
+  bibtex: "@inproceedings{chang2026retif,\n  title={ReTIF: Granularity-Aware Multitask\
+    \ Interaction Routing for RNA-Compound Interaction Prediction and Binding-Site\
+    \ Localization},\n  author={Chang, Ao and Zhu, Heqin and Chen, Haobin and Wang,\
+    \ Chenxi and Wang, Xin and Zeng, Xiaoyu and Ding, Yilin and Xiong, Peng and Zhou,\
+    \ S. Kevin},\n  booktitle={Proceedings of the AAAI Conference on Artificial Intelligence},\n\
+    \  year={2027},\n  url={https://www.biorxiv.org/content/early/2026/09/06/2026.09.02.748859}\n\
+    }"
+  submission: Accepted
 - id: zhu2026open
   title: An open structure-guided RNA foundation model for generalizable prediction
   authors:
@@ -229,58 +284,6 @@
     \ Liqin and Zhang, Odin},\n  journal={bioRxiv},\n  pages={2026--08},\n  year={2026},\n\
     \  publisher={Cold Spring Harbor Laboratory},\n  url={https://www.biorxiv.org/content/early/2026/08/18/2026.08.15.744087},\n\
     \  doi={10.64898/2026.08.15.744087}\n}"
-- id: chang2026retif
-  title: 'ReTIF: Granularity-Aware Multitask Interaction Routing for RNA-Compound
-    Interaction Prediction and Binding-Site Localization'
-  authors:
-  - name: Ao Chang
-    highlight: false
-    first_author: true
-    corresponding: false
-  - name: Heqin Zhu
-    highlight: true
-    first_author: true
-    corresponding: false
-  - name: Haobin Chen
-    highlight: false
-    first_author: false
-    corresponding: false
-  - name: Chenxi Wang
-    highlight: false
-    first_author: false
-    corresponding: false
-  - name: Xin Wang
-    highlight: false
-    first_author: false
-    corresponding: false
-  - name: Xiaoyu Zeng
-    highlight: false
-    first_author: false
-    corresponding: false
-  - name: Yilin Ding
-    highlight: false
-    first_author: false
-    corresponding: false
-  - name: Peng Xiong
-    highlight: false
-    first_author: false
-    corresponding: true
-  - name: S. Kevin Zhou
-    highlight: false
-    first_author: false
-    corresponding: true
-  year: 2026
-  venue: bioRxiv
-  venue_type: preprint
-  url: https://www.biorxiv.org/content/early/2026/09/06/2026.09.02.748859
-  links: {}
-  bibtex: "@article{chang2026retif,\n  title={ReTIF: Granularity-Aware Multitask Interaction\
-    \ Routing for RNA-Compound Interaction Prediction and Binding-Site Localization},\n\
-    \  author={Chang, Ao and Zhu, Heqin and Chen, Haobin and Wang, Chenxi and Wang,\
-    \ Xin and Zeng, Xiaoyu and Ding, Yilin and Xiong, Peng and Zhou, S. Kevin},\n\
-    \  journal={bioRxiv},\n  pages={2026--09},\n  year={2026},\n  publisher={Cold\
-    \ Spring Harbor Laboratory},\n  url={https://www.biorxiv.org/content/early/2026/09/06/2026.09.02.748859},\n\
-    \  doi={10.64898/2026.09.02.748859}\n}"
 - id: chen2026marr
   title: 'MARR: Decoupling Policy, Execution, and Calibration for All-in-One Medical
     Image Restoration'
