@@ -49,6 +49,14 @@
 }
 
 .page__content {
+  // Leave room for the sticky masthead when smooth scrolling to a paper.
+  .publication-anchor {
+    display: inline-block;
+    vertical-align: top;
+    position: relative;
+    top: -4rem;
+  }
+
   #about-me{
     margin-top: -10em;
       &:before { 
