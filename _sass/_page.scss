@@ -49,6 +49,22 @@
 }
 
 .page__content {
+  .earlier-news > summary {
+    width: fit-content;
+    padding: 0.35em 0.8em;
+    border: 1px solid $border-color;
+    border-radius: $border-radius;
+    color: $link-color;
+    font-weight: 600;
+    cursor: pointer;
+
+    &:hover,
+    &:focus-visible {
+      border-color: currentColor;
+      color: $link-color-hover;
+    }
+  }
+
   // Leave room for the sticky masthead when smooth scrolling to a paper.
   .publication-anchor {
     display: inline-block;

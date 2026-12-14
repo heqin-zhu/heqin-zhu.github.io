@@ -45,15 +45,20 @@ body {
 
 <!-- 🔥 -->
 # News
-- 12/2026: &nbsp; ReTIF ([bioRxiv](https://www.biorxiv.org/content/early/2026/09/06/2026.09.02.748859), [code](https://github.com/chuyhu/ReTIF)) has been accepted by **AAAI 2027**.
-- 11/2026: &nbsp; [structRFM](https://doi.org/10.1038/s41586-026-11210-2) has been published in **Nature**.
-- 08/2026: &nbsp; We release NACraft ([bioRxiv](https://www.biorxiv.org/content/early/2026/08/18/2026.08.15.744087), [code](https://github.com/OTeam-AI4S-AI4S/NACraft)), a training-free, programmatic framework for protein-binding nucleic-acid aptamer design.
-- 05/2026: &nbsp; Honored to be awarded the **Chinese Academy of Sciences, the President Scholarship**.
-- 03/2026: &nbsp; Honored to be awarded as the **Outstanding Graduate of USTC** and **Anhui Provincial Outstanding Graduate** (Ph.D., Class of 2026).
-- 01/2026: &nbsp; NC-Bench ([bioRxiv](https://www.biorxiv.org/content/early/2025/11/17/2025.11.16.688746), [code](https://github.com/heqin-zhu/NCBench/)) has been accepted by **ICLR 2026**.
-- 08/2025: &nbsp; We release structRFM ([bioRxiv](https://www.biorxiv.org/content/early/2025/08/07/2025.08.06.668731), [code](https://github.com/heqin-zhu/structRFM)), a structure-guided RNA foundation model for structural and functional inference.
-- 07/2025: &nbsp; [BPfold](https://www.nature.com/articles/s41467-025-60048-1) has been published in **Nature Communications**.
-- 10/2024: &nbsp; We release BPfold ([bioRxiv](https://www.biorxiv.org/content/10.1101/2024.10.22.619430v1), [code](https://github.com/heqin-zhu/BPfold)), an effective tool for RNA secondary structure prediction.
+
+{% assign news_limit = 8 %}
+{% for item in site.data.news limit: news_limit -%}
+- {{ item.date }}: &nbsp; {{ item.text }}
+{% endfor %}
+{% if site.data.news.size > news_limit %}
+<details class="earlier-news" markdown="block">
+<summary>Earlier news</summary>
+
+{% for item in site.data.news offset: news_limit -%}
+- {{ item.date }}: &nbsp; {{ item.text }}
+{% endfor %}
+</details>
+{% endif %}
 
 <!-- 📝 -->
 # Publications
