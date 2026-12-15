@@ -9,6 +9,8 @@ redirect_from:
 
 # About
 
+[CV]({{ site.author.CV | relative_url }}) · [简历]({{ site.author.CV_zh | relative_url }})
+
 <!-- 📖 -->
 ## Educations
 - 09/2023 - 06/2026, Ph.D. of Biomedical Engineering, Suzhou Institute for Advanced Research, University of Science and Technology of China ([USTC](http://en.ustc.edu.cn/)), Suzhou, China
