@@ -49,6 +49,10 @@
 }
 
 .page__content {
+  h2[id] {
+    scroll-margin-top: 4rem;
+  }
+
   .earlier-news > summary {
     width: fit-content;
     padding: 0.35em 0.8em;

@@ -184,6 +184,11 @@
     color: $masthead-link-color;
     text-decoration: none;
 
+    &[aria-current="page"] {
+      color: $link-color;
+      font-weight: bold;
+    }
+
     &:hover {
       color: $masthead-link-color-hover;
     }
@@ -209,8 +214,6 @@
       vertical-align: middle;
 
       &:first-child {
-        font-weight: bold;
-
         a {
           margin-left: 0;
         }
