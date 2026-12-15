@@ -9,6 +9,103 @@ markdown: 0
 <p>(<code>#</code>: equal contribution, <code>*</code>: corresponding author. Full list | <a href="https://scholar.google.com/citations?user=YkfSFekAAAAJ">Google Scholar</a>)</p>
 
 <style>
+.pub-filters:not([hidden]) {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 7.5em 20em auto;
+  align-items: end;
+  gap: 0.8em;
+  margin: 1.25em 0 0.8em;
+  font-size: 0.94em;
+}
+
+.pub-filters label {
+  min-width: 0;
+  margin: 0;
+  font-weight: 600;
+}
+
+.pub-filters input,
+.pub-filters select,
+.pub-filters button {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 2.75em;
+  margin: 0.3em 0 0;
+  padding: 0.4em 0.6em;
+  font-weight: normal;
+  background: #fff;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-shadow: none;
+}
+
+.pub-filters button {
+  padding-inline: 0.9em;
+  color: #224b8d;
+  background: #fafafa;
+  white-space: nowrap;
+}
+
+.pub-filters button:hover,
+.pub-filters :focus-visible {
+  border-color: #224b8d;
+}
+
+.pub-filters :focus-visible {
+  outline: 2px solid #224b8d;
+  outline-offset: 2px;
+}
+
+#pub-count {
+  float: right;
+  color: #555;
+  font-style: normal;
+}
+
+@media (min-width: 561px) and (max-width: 1000px) {
+  .pub-filters:not([hidden]) {
+    grid-template-columns: 7.5em minmax(0, 1fr) auto;
+  }
+
+  .pub-filters label:first-child {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 560px) {
+  .pub-filters:not([hidden]) {
+    grid-template-columns: minmax(0, 1fr) 7em;
+    gap: 0.5em;
+    font-size: 1em;
+  }
+
+  .pub-filters label:last-of-type,
+  .pub-filters button {
+    grid-column: 1 / -1;
+  }
+
+  .pub-filters input,
+  .pub-filters select {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 360px) {
+  .pub-filters input::placeholder {
+    font-size: 13px;
+  }
+
+  .pub-filters select {
+    min-height: 44px;
+    font-size: 14px;
+  }
+
+  #pub-count {
+    float: none;
+    display: block;
+  }
+}
+
 .pub-year {
   font-size: 1.4em;
   font-weight: bold;
@@ -128,23 +225,48 @@ markdown: 0
 }
 </style>
 
+<form id="publication-filters" class="pub-filters" role="search" aria-label="Filter publications" hidden>
+  <label>Search publications
+    <input type="search" name="q" placeholder="Title, author, or venue" maxlength="200">
+  </label>
+  <label>Year
+    <select name="year">
+      <option value="">All years</option>
+      {% assign years = site.data.publications | map: 'year' | uniq %}
+      {% for year in years %}
+        <option value="{{ year }}">{{ year }}</option>
+      {% endfor %}
+    </select>
+  </label>
+  <label>Topic
+    <select name="topic">
+      <option value="">All topics</option>
+      {% assign topics = site.data.publications | map: 'topic' | uniq | sort %}
+      {% for topic in topics %}
+        <option value="{{ topic | slugify }}">{{ topic | escape }}</option>
+      {% endfor %}
+    </select>
+  </label>
+  <button type="reset">Clear filters</button>
+</form>
+
 <div class="pub-legend">
+  <span id="pub-count" role="status" aria-atomic="true"></span>
   <span class="pub-legend-badge-pub"></span> Published &nbsp;&nbsp;
   <span class="pub-legend-badge-pre"></span> Preprint
 </div>
+<p id="pub-no-results" hidden>No matching publications. Try another search or clear the filters.</p>
 
 {% assign current_year = nil %}
 {% for pub in site.data.publications %}
   {% unless pub.year == current_year %}
     {% assign current_year = pub.year %}
-    <div class="pub-year">{{ current_year }}</div>
+    <div class="pub-year" data-year="{{ current_year }}">{{ current_year }}</div>
   {% endunless %}
 
-  {% if pub.venue_type == 'preprint' %}
-    <div class="pub-card pub-card-preprint">
-  {% else %}
-    <div class="pub-card">
-  {% endif %}
+  <div class="pub-card{% if pub.venue_type == 'preprint' %} pub-card-preprint{% endif %}"
+       data-year="{{ pub.year }}" data-topic="{{ pub.topic | slugify }}"
+       data-alias="{{ pub.links.code | split: '/' | last | escape }}">
 
     <div class="pub-venue">
       {% if pub.venue_type == 'preprint' %}
@@ -214,6 +336,7 @@ markdown: 0
   </div>
 {% endfor %}
 
+<script src="{{ '/assets/js/publication-filters.js' | relative_url }}" defer></script>
 <script>
 document.querySelectorAll('.pub-bibtex-btn').forEach(function(btn) {
   btn.addEventListener('click', function() {

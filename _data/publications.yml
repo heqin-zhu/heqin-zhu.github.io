@@ -41,6 +41,7 @@
   year: 2027
   venue: AAAI
   venue_type: conference
+  topic: Molecular Interaction and Scoring
   url: https://www.biorxiv.org/content/early/2026/09/06/2026.09.02.748859
   links:
     biorxiv: https://www.biorxiv.org/content/biorxiv/early/2026/09/06/2026.09.02.748859.full.pdf
@@ -103,6 +104,7 @@
   year: 2026
   venue: Nature
   venue_type: journal
+  topic: Biological Foundation Models
   url: https://doi.org/10.1038/s41586-026-11210-2
   links:
     paper: https://doi.org/10.1038/s41586-026-11210-2
@@ -161,6 +163,7 @@
   year: 2026
   venue: NeurIPS
   venue_type: conference
+  topic: Medical Imaging
   url: https://arxiv.org/abs/2510.07041
   links: {}
   bibtex: "@inproceedings{tang2025u,\n  title={U-Bench: A Comprehensive Understanding\
@@ -204,6 +207,7 @@
   year: 2026
   venue: ICLR
   venue_type: conference
+  topic: Structure and Function Prediction
   url: ''
   links:
     biorxiv: https://www.biorxiv.org/content/early/2025/11/17/2025.11.16.688746
@@ -275,6 +279,7 @@
   year: 2026
   venue: bioRxiv
   venue_type: preprint
+  topic: Molecular Design
   url: https://www.biorxiv.org/content/early/2026/08/18/2026.08.15.744087
   links: {}
   bibtex: "@article{zhu2026nacraft,\n  title={NACraft: Programmatic nucleic-acid aptamer\
@@ -315,6 +320,7 @@
   year: 2026
   venue: arXiv
   venue_type: preprint
+  topic: Medical Imaging
   url: https://arxiv.org/abs/2609.06645
   links: {}
   bibtex: "@article{chen2026marr,\n  title={MARR: Decoupling Policy, Execution, and\
@@ -373,6 +379,7 @@
   year: 2026
   venue: arXiv
   venue_type: preprint
+  topic: Recursive Self-Improvement
   url: https://arxiv.org/abs/2609.10121
   links: {}
   bibtex: "@article{zhou2026admet,\n  title={ADMET-EvO: a self-evolving scientific\
@@ -392,6 +399,7 @@
   year: 2026
   venue: arXiv
   venue_type: preprint
+  topic: Structure and Function Prediction
   url: https://arxiv.org/abs/2609.37414
   links: {}
   bibtex: "@article{team2026leveraging,\n  title={Leveraging secondary-structure information\
@@ -429,6 +437,7 @@
   year: 2026
   venue: arXiv
   venue_type: preprint
+  topic: Medical Imaging
   url: https://arxiv.org/abs/2609.06733
   links: {}
   bibtex: "@article{chen2026lassnet,\n  title={LASSNet: Level-Aware Availability-Conditioned\
@@ -446,6 +455,7 @@
   year: 2026
   venue: arXiv
   venue_type: preprint
+  topic: Molecular Design
   url: https://arxiv.org/abs/2610.09548
   links: {}
   bibtex: "@article{team2026novo,\n  title={De novo design of monoclonal and bispecific\
@@ -498,6 +508,7 @@
   year: 2026
   venue: bioRxiv
   venue_type: preprint
+  topic: Molecular Interaction and Scoring
   url: https://www.biorxiv.org/content/10.64898/2026.10.15.759315.full.pdf
   links:
     biorxiv: https://www.biorxiv.org/content/10.64898/2026.10.15.759315.full.pdf
@@ -545,6 +556,7 @@
   year: 2026
   venue: arXiv
   venue_type: preprint
+  topic: Clinical AI
   url: https://arxiv.org/abs/2604.23605
   links: {}
   bibtex: "@article{lv2026thinking,\n  title={Thinking Like a Clinician: A Cognitive\
@@ -594,6 +606,7 @@
   year: 2026
   venue: bioRxiv
   venue_type: preprint
+  topic: Biological Foundation Models
   url: https://www.biorxiv.org/content/biorxiv/early/2026/11/22/2026.11.20.768117.full.pdf
   links:
     biorxiv: https://www.biorxiv.org/content/biorxiv/early/2026/11/22/2026.11.20.768117.full.pdf
@@ -636,6 +649,7 @@
   year: 2025
   venue: Nature Communications
   venue_type: journal
+  topic: Structure and Function Prediction
   url: ''
   links:
     paper: https://www.nature.com/articles/s41467-025-60048-1
@@ -683,6 +697,7 @@
   year: 2025
   venue: NAR Genomics and Bioinformatics
   venue_type: journal
+  topic: Structure and Function Prediction
   url: ''
   links:
     paper: https://academic.oup.com/nargab/article-pdf/7/4/lqaf210/66173875/lqaf210.pdf
@@ -732,6 +747,7 @@
   year: 2024
   venue: IJCARS
   venue_type: journal
+  topic: Medical Imaging
   url: ''
   links: {}
   bibtex: "@article{huang2024pele,\n  title={Pele scores: pelvic x-ray landmark detection\
@@ -766,6 +782,7 @@
   year: 2024
   venue: Medical Image Analysis
   venue_type: journal
+  topic: Medical Imaging
   url: ''
   links:
     code: https://github.com/Curli-quan/SCP_SampleChoicePolicy
@@ -796,6 +813,7 @@
   year: 2024
   venue: IEEE Transactions on Medical Imaging
   venue_type: journal
+  topic: Medical Imaging
   url: ''
   links:
     code: https://github.com/Curli-quan/IGU-Aug
@@ -843,6 +861,7 @@
   year: 2024
   venue: MICCAI
   venue_type: conference
+  topic: Medical Imaging
   url: ''
   links:
     code: https://github.com/FengheTan9/HySparK
@@ -883,6 +902,7 @@
   year: 2024
   venue: MICCAI
   venue_type: conference
+  topic: Medical Imaging
   url: ''
   links: {}
   bibtex: "@inproceedings{wang2024six,\n  title={SIX-Net: Spatial-Context Information\
@@ -918,6 +938,7 @@
   year: 2024
   venue: arXiv
   venue_type: preprint
+  topic: Medical Imaging
   url: https://arxiv.org/abs/2412.06499
   links: {}
   bibtex: "@article{zhou2024hybrid,\n  title={Hybrid attention network: an efficient\
@@ -950,6 +971,7 @@
   year: 2023
   venue: arXiv
   venue_type: preprint
+  topic: Medical Imaging
   url: https://arxiv.org/abs/2306.05107
   links: {}
   bibtex: "@article{quan2023unsupervised,\n  title={Unsupervised augmentation optimization\
@@ -982,6 +1004,7 @@
   year: 2023
   venue: MICCAI
   venue_type: conference
+  topic: Medical Imaging
   url: ''
   links:
     paper: https://link.springer.com/chapter/10.1007/978-3-031-43907-0_3
@@ -1019,6 +1042,7 @@
   year: 2023
   venue: MIDL
   venue_type: conference
+  topic: Medical Imaging
   url: https://arxiv.org/abs/2311.10121
   links:
     code: https://github.com/Curli-quan/Slide-SAM
@@ -1056,6 +1080,7 @@
   year: 2022
   venue: arXiv
   venue_type: preprint
+  topic: Medical Imaging
   url: https://arxiv.org/abs/2203.01687
   links: {}
   bibtex: "@article{yao2022relative,\n  title={Relative distance matters for one-shot\
@@ -1080,6 +1105,7 @@
   year: 2022
   venue: arXiv
   venue_type: preprint
+  topic: Medical Imaging
   url: https://arxiv.org/abs/2203.06433
   links: {}
   bibtex: "@article{zhu2022datr,\n  title={Datr: Domain-adaptive transformer for multi-domain\
@@ -1116,6 +1142,7 @@
   year: 2022
   venue: arXiv
   venue_type: preprint
+  topic: Computer Vision
   url: https://arxiv.org/abs/2203.06429
   links: {}
   bibtex: "@article{zhu2022dftr,\n  title={DFTR: Depth-supervised fusion transformer\
@@ -1145,6 +1172,7 @@
   year: 2022
   venue: BME Frontiers
   venue_type: journal
+  topic: Medical Imaging
   url: ''
   links:
     paper: https://spj.science.org/doi/full/10.34133/2022/9765095
@@ -1175,6 +1203,7 @@
   year: 2021
   venue: MICCAI
   venue_type: conference
+  topic: Medical Imaging
   url: ''
   links:
     paper: https://link.springer.com/chapter/10.1007/978-3-030-87240-3_9
@@ -1236,6 +1265,7 @@
   year: 2021
   venue: IJCARS
   venue_type: journal
+  topic: Medical Imaging
   url: ''
   links: {}
   bibtex: "@article{liu2021deep,\n  title={Deep learning to segment pelvic bones:\
@@ -1268,6 +1298,7 @@
   year: 2021
   venue: IPMI
   venue_type: conference
+  topic: Medical Imaging
   url: ''
   links: {}
   bibtex: "@inproceedings{lyu20213,\n  title={A 3 DSegNet: anatomy-aware artifact\

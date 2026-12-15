@@ -2,9 +2,11 @@
 # Merged with bib data by scripts/bib_to_yaml.py
 # Fields: first_author (bool), corresponding (bool), highlight (bool), links (map)
 # Optional submission text is displayed separately from the publication venue.
+# Topic is used only by the Publication List filter.
 
 # RNA Foundation Model
 zhu2026open:
+  topic: Biological Foundation Models
   # Published in Nature (2026-11); overrides protect against Zotero/Scholar re-exports
   title: "An open structure-guided RNA foundation model for generalizable prediction"
   year: 2026
@@ -42,6 +44,7 @@ zhu2026open:
 
 # RNA Structure Prediction
 zhu2026nc:
+  topic: Structure and Function Prediction
   title: "NC-Bench and NCfold: A Benchmark and Closed-Loop Framework for RNA Non-Canonical Base-Pair Prediction"
   authors_annotation:
     - name: "Heqin Zhu"
@@ -65,6 +68,7 @@ zhu2026nc:
     poster: "https://heqin-zhu.github.io/files/poster/poster_NCBench.pdf"
 
 zhu2025deep:
+  topic: Structure and Function Prediction
   authors_annotation:
     - name: "Heqin Zhu"
       highlight: true
@@ -85,6 +89,7 @@ zhu2025deep:
 
 # RNA Function Prediction
 zhang2025ireseek:
+  topic: Structure and Function Prediction
   authors_annotation:
     - name: "Feng Zhang"
       first_author: true
@@ -105,6 +110,7 @@ zhang2025ireseek:
 
 # Universal Model & Domain Adaptation
 zhu2023uod:
+  topic: Medical Imaging
   authors_annotation:
     - name: "Heqin Zhu"
       highlight: true
@@ -120,6 +126,7 @@ zhu2023uod:
     poster: "https://heqin-zhu.github.io/files/poster/poster_UOD.pdf"
 
 zhu2022learning:
+  topic: Medical Imaging
   authors_annotation:
     - name: "Heqin Zhu"
       highlight: true
@@ -132,6 +139,7 @@ zhu2022learning:
     code: "https://github.com/MIRACLE-Center/YOLO_Universal_Anatomical_Landmark_Detection"
 
 zhu2021you:
+  topic: Medical Imaging
   authors_annotation:
     - name: "Heqin Zhu"
       highlight: true
@@ -146,6 +154,7 @@ zhu2021you:
 
 # Unsupervised & Self-supervised & Few-shot learning
 quan2024images:
+  topic: Medical Imaging
   authors_annotation:
     - name: "Quan Quan"
       first_author: true
@@ -160,6 +169,7 @@ quan2024images:
     code: "https://github.com/Curli-quan/SCP_SampleChoicePolicy"
 
 quan2024igu:
+  topic: Medical Imaging
   authors_annotation:
     - name: "Quan Quan"
       first_author: true
@@ -174,6 +184,7 @@ quan2024igu:
     arxiv: "https://arxiv.org/abs/2211.07118"
 
 quan2023slide:
+  topic: Medical Imaging
   authors_annotation:
     - name: "Quan Quan"
       first_author: true
@@ -189,6 +200,7 @@ quan2023slide:
     code: "https://github.com/Curli-quan/Slide-SAM"
 
 tang2024hyspark:
+  topic: Medical Imaging
   authors_annotation:
     - name: "Fenghe Tang"
     - name: "Ronghao Xu"
@@ -206,6 +218,7 @@ tang2024hyspark:
 
 # Papers only in bib (no about.md entry) — minimal annotations
 zhu2022datr:
+  topic: Medical Imaging
   authors_annotation:
     - name: "Heqin Zhu"
       highlight: true
@@ -213,6 +226,7 @@ zhu2022datr:
     - name: "S. Kevin Zhou"
 
 zhu2022dftr:
+  topic: Computer Vision
   authors_annotation:
     - name: "Heqin Zhu"
       highlight: true
@@ -224,6 +238,7 @@ zhu2022dftr:
       corresponding: true
 
 huang2024pele:
+  topic: Medical Imaging
   authors_annotation:
     - name: "Zhen Huang"
       first_author: true
@@ -238,6 +253,7 @@ huang2024pele:
     - name: "S. Kevin Zhou"
 
 liu2021deep:
+  topic: Medical Imaging
   full_author_list:
     - name: "Pengbo Liu"
     - name: "Hu Han"
@@ -253,6 +269,7 @@ liu2021deep:
     - name: "S. Kevin Zhou"
 
 yao2022relative:
+  topic: Medical Imaging
   authors_annotation:
     - name: "Qingsong Yao"
     - name: "Jianji Wang"
@@ -263,6 +280,7 @@ yao2022relative:
     - name: "S. Kevin Zhou"
 
 wang2024six:
+  topic: Medical Imaging
   authors_annotation:
     - name: "Xinyi Wang"
     - name: "Zikang Xu"
@@ -273,6 +291,7 @@ wang2024six:
     - name: "S. Kevin Zhou"
 
 lyu20213:
+  topic: Medical Imaging
   authors_annotation:
     - name: "Yuanyuan Lyu"
     - name: "Haofu Liao"
@@ -281,6 +300,7 @@ lyu20213:
     - name: "S. Kevin Zhou"
 
 tang2025u:
+  topic: Medical Imaging
   venue_short: "NeurIPS"
   venue_type: conference
   year: 2026
@@ -305,6 +325,7 @@ tang2025u:
     - name: "Chenxu Wu"
     - name: "S. Kevin Zhou"
 zhu2026nacraft:
+  topic: Molecular Design
   url: "https://www.biorxiv.org/content/early/2026/08/18/2026.08.15.744087"
   full_author_list:
     - name: Heqin Zhu
@@ -325,6 +346,7 @@ zhu2026nacraft:
     - name: Odin Zhang
       corresponding: true
 chang2026retif:
+  topic: Molecular Interaction and Scoring
   # Keep the original entry key; the accepted conference year is 2027.
   year: 2027
   venue_short: "AAAI"
@@ -353,6 +375,7 @@ chang2026retif:
     biorxiv: "https://www.biorxiv.org/content/biorxiv/early/2026/09/06/2026.09.02.748859.full.pdf"
     code: "https://github.com/chuyhu/ReTIF"
 zhou2026admet:
+  topic: Recursive Self-Improvement
   full_author_list:
     - name: Yiling Zhou
       first_author: true
@@ -374,6 +397,7 @@ zhou2026admet:
       corresponding: true
 
 wang2026ligrna:
+  topic: Molecular Interaction and Scoring
   title: "LigRNA: High-accuracy prediction of RNA-ligand binding sites via dynamic chemical complementarity and language model encoding"
   year: 2026
   venue_short: "bioRxiv"
@@ -402,6 +426,7 @@ wang2026ligrna:
     code: "https://github.com/WillowWang0216/LigRNA"
 
 chang2026open:
+  topic: Biological Foundation Models
   title: "An open long non-coding RNA foundation model for generalizable prediction"
   year: 2026
   venue_short: "bioRxiv"
@@ -428,3 +453,19 @@ chang2026open:
   links:
     biorxiv: "https://www.biorxiv.org/content/biorxiv/early/2026/11/22/2026.11.20.768117.full.pdf"
     code: "https://github.com/chuyhu/LncRFM"
+
+# Filter topics for entries without other overrides
+team2026novo:
+  topic: Molecular Design
+team2026leveraging:
+  topic: Structure and Function Prediction
+lv2026thinking:
+  topic: Clinical AI
+chen2026marr:
+  topic: Medical Imaging
+chen2026lassnet:
+  topic: Medical Imaging
+zhou2024hybrid:
+  topic: Medical Imaging
+quan2023unsupervised:
+  topic: Medical Imaging

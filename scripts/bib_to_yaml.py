@@ -228,6 +228,7 @@ def convert_entry(entry: dict, extra: dict, raw_bibtex: dict) -> dict:
         "year": year,
         "venue": venue_short,
         "venue_type": venue_type,
+        "topic": extra_data.get("topic") or "Other",
         "url": url,
         "links": links,
         "bibtex": extra_data.get("bibtex", raw_bibtex.get(bib_id, "")),
