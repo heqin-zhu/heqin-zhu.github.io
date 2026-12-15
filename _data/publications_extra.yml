@@ -40,6 +40,7 @@ zhu2026open:
     paper: "https://doi.org/10.1038/s41586-026-11210-2"
     biorxiv: https://www.biorxiv.org/content/early/2025/08/07/2025.08.06.668731
     code: "https://github.com/heqin-zhu/structRFM"
+    page: "https://heqin-zhu-structrfm-demo.hf.space/"
     pypi: "https://pypi.org/project/structRFM/"
 
 # RNA Structure Prediction

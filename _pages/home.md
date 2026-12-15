@@ -77,7 +77,7 @@ body {
 
 ### Biological Foundation Model
 - <span class="publication-anchor" id="pub-structrfm"></span>![citations](https://img.shields.io/badge/2026-Nature-blue) [An open structure-guided RNA foundation model for generalizable prediction](https://doi.org/10.1038/s41586-026-11210-2)\
-**Heqin Zhu**, Ruifeng Li, Ao Chang, Haobin Chen, Feng Zhang, Fenghe Tang, Tong Ye, Xin Li, Yunjie Gu, Peng Xiong\*, S. Kevin Zhou\*&nbsp;&nbsp;[![](https://img.shields.io/github/stars/heqin-zhu/structRFM.svg?label=Stars&style=social)](https://github.com/heqin-zhu/structRFM)[[code](https://github.com/heqin-zhu/structRFM)][[PyPI](https://pypi.org/project/structRFM/)]
+**Heqin Zhu**, Ruifeng Li, Ao Chang, Haobin Chen, Feng Zhang, Fenghe Tang, Tong Ye, Xin Li, Yunjie Gu, Peng Xiong\*, S. Kevin Zhou\*&nbsp;&nbsp;[![](https://img.shields.io/github/stars/heqin-zhu/structRFM.svg?label=Stars&style=social)](https://github.com/heqin-zhu/structRFM)[[code](https://github.com/heqin-zhu/structRFM)][[page](https://heqin-zhu-structrfm-demo.hf.space/)][[PyPI](https://pypi.org/project/structRFM/)]
 
 - <span class="publication-anchor" id="pub-lncrfm"></span>![citations](https://img.shields.io/badge/2026-bioRxiv-lightgrey) [An open long non-coding RNA foundation model for generalizable prediction](https://www.biorxiv.org/content/biorxiv/early/2026/11/22/2026.11.20.768117.full.pdf)&nbsp;&nbsp;(**Nature, Submitted**)\
 Ao Chang\#, **Heqin Zhu**\#\*, Ruifeng Li\#, Haobin Chen, Chenxi Wang, Fenghe Tang, Qingsong Yao, Peng Xiong\*, S. Kevin Zhou\*&nbsp;&nbsp;[![](https://img.shields.io/github/stars/chuyhu/LncRFM.svg?label=Stars&style=social)](https://github.com/chuyhu/LncRFM)[[code](https://github.com/chuyhu/LncRFM)]
